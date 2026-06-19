@@ -2,4 +2,7 @@ Projeto de Controle de Versões
 projeto de Controle de Verções:
 Responsavel: Francisco Clenison santos de Araujo
 curso:Full Stack
-
+Cronograma:
+-Levantamento de Requisitos
+-Desenvplvimento
+-Testes
